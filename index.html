@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sunrise Paradise Hotel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Sunrise Paradise Hotel</h1>
+    <nav>
+      <ul>
+        <li><a href="#reservations">Reservations</a></li>
+        <li><a href="#food">Dining</a></li>
+        <li><a href="#recreation">Recreation</a></li>
+        <li><a href="#directions">Directions</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2>Welcome to Your Home Away From Home</h2>
+    <p>Luxury, comfort, and unforgettable experiences await you.</p>
+  </section>
+
+  <!-- Reservations -->
+  <section id="reservations">
+    <h2>Reservations</h2>
+    <form>
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" required>
+      
+      <label for="checkin">Check-in Date:</label>
+      <input type="date" id="checkin" required>
+      
+      <label for="checkout">Check-out Date:</label>
+      <input type="date" id="checkout" required>
+      
+      <label for="guests">Number of Guests:</label>
+      <input type="number" id="guests" min="1" required>
+      
+      <button type="submit">Book Now</button>
+    </form>
+  </section>
+
+<!-- Rooms & Suites -->
+<section id="rooms">
+  <h2>Our Rooms & Suites</h2>
+  <p>Experience Elegance & Comfort</p>
+  <div class="room-gallery">
+    <div>
+      <img src="images/luxury-suite.jpg" alt="Luxury Suite">
+      <p>Luxury Suite</p>
+    </div>
+    <div>
+      <img src="images/ocean-view.jpg" alt="Ocean View Room">
+      <p>Ocean View Room</p>
+    </div>
+    <div>
+      <img src="images/deluxe-room.jpg" alt="Deluxe Room">
+      <p>Deluxe Room</p>
+    </div>
+    <div>
+      <img src="images/family-suite.jpg" alt="Family Suite">
+      <p>Family Suite</p>
+    </div>
+  </div>
+</section>
+
+  <!-- Dining -->
+  <section id="food">
+    <h2>Dining Options</h2>
+    <div class="food-gallery">
+      <div>
+        <img src="images/breakfast.jpg" alt="Breakfast Buffet">
+        <p>International Breakfast Buffet</p>
+      </div>
+      <div>
+        <img src="images/lunch.jpg" alt="Lunch">
+        <p>Fresh Seafood & Local Cuisine</p>
+      </div>
+      <div>
+        <img src="images/dinner.jpg" alt="Dinner">
+        <p>Fine Dining Experience</p>
+      </div>
+    </div>
+  </section>
+  
+<!-- Recreation -->
+<section id="recreation">
+  <h2>Recreation Activities</h2>
+  <div class="recreation-gallery">
+    <div>
+      <img src="images/pool.jpg" alt="Swimming Pool">
+      <p>Swimming Pool</p>
+    </div>
+    <div>
+      <img src="images/fitness.jpg" alt="Fitness Center">
+      <p>Fitness Center</p>
+    </div>
+    <div>
+      <img src="images/volleyball.jpg" alt="Beach Volleyball">
+      <p>Beach Volleyball</p>
+    </div>
+    <div>
+      <img src="images/boat.jpg" alt="Boat Rides">
+      <p>Boat Rides</p>
+    </div>
+    <div>
+      <img src="images/music.jpg" alt="Live Music Nights">
+      <p>Live Music Nights</p>
+    </div>
+  </div>
+</section>
+  
+
+  <!-- Directions -->
+  <section id="directions">
+    <h2>Directions</h2>
+    <p>We are located in the heart of Mombasa County, easily accessible by road.</p>
+    <iframe
+  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d127647.4184302042!2d39.6173083!3d-4.0434776!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1840136f7f0e5c3f%3A0x5b6f9c1e4f9f9b9f!2sMombasa!5e0!3m2!1sen!2ske!4v1710000000000" 
+  width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy">
+</iframe>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Sunrise Paradise Hotel | Contact: info@sunriseparadise.com</p>
+  </footer>
+</body>
+</html>

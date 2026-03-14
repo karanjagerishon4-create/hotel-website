@@ -1,0 +1,155 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: #f9f9f9;
+  color: #333;
+}
+
+/* Header */
+header {
+  background: #004080;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+header nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+header nav ul li {
+  margin: 0 15px;
+}
+header nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Hero Section */
+.hero {
+  background: url('images/hotel.jpg') no-repeat center center/cover;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+.hero h2 {
+  font-size: 2.5em;
+}
+.hero p {
+  font-size: 1.2em;
+}
+
+/* Sections */
+section {
+  padding: 40px 20px;
+  text-align: center;
+}
+section h2 {
+  margin-bottom: 20px;
+  color: #004080;
+}
+
+/* Reservations Form */
+form {
+  max-width: 400px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+}
+form label {
+  margin: 10px 0 5px;
+}
+form input, form button {
+  padding: 10px;
+  margin-bottom: 15px;
+}
+form button {
+  background: #004080;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+form button:hover {
+  background: #0066cc;
+}
+
+/* Food Gallery */
+.food-gallery {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.food-gallery div {
+  width: 200px;
+}
+.food-gallery img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+/* Recreation */
+#recreation ul {
+  list-style: none;
+  font-size: 1.2em;
+}
+#recreation li {
+  margin: 10px 0;
+}
+
+/* Footer */
+footer {
+  background: #004080;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+/* Rooms & Suites */
+.room-gallery {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 20px;
+}
+.room-gallery div {
+  width: 220px;
+}
+.room-gallery img {
+  width: 100%;
+  border-radius: 8px;
+}
+.room-gallery p {
+  margin-top: 8px;
+  font-weight: bold;
+  color: #004080;
+}
+/* Recreation Gallery */
+.recreation-gallery {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 20px;
+}
+.recreation-gallery div {
+  width: 200px;
+}
+.recreation-gallery img {
+  width: 100%;
+  border-radius: 8px;
+}
+.recreation-gallery p {
+  margin-top: 8px;
+  font-weight: bold;
+  color: #004080;
+}
